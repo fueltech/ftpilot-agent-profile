@@ -1,0 +1,37 @@
+{
+  "ucp": {
+    "version": "2026-08-25",
+    "capabilities": {
+      "dev.ucp.shopping.catalog.search": [
+        {
+          "version": "2026-08-25"
+        }
+      ],
+      "dev.ucp.shopping.catalog.lookup": [
+        {
+          "version": "2026-08-25"
+        }
+      ],
+      "dev.shopify.catalog": [
+        {
+          "version": "2026-08-25",
+          "extends": [
+            "dev.ucp.shopping.catalog.lookup",
+            "dev.ucp.shopping.catalog.search"
+          ]
+        }
+      ]
+    }
+  },
+  "keys": [
+    {
+      "kid": "ftpilot-2026-12",
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "aL8kyRvG8sL5pnr_25XVEM_9yLbduCqq20MV2g1NLZQ",
+      "y": "XiHa3cur5ugzrLzIHE9aP7R1_4IKYPdx6T8aEXUnAyg",
+      "use": "sig",
+      "alg": "ES256"
+    }
+  ]
+}
